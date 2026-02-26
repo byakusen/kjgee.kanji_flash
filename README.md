@@ -1,0 +1,1 @@
+# kjgee.kanji_flash
